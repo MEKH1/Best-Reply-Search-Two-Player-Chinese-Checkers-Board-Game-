@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<div class="headerBar">
+
+    <div class="headerLeft"></div>
+
+    <div class="headerCenter">
+        <h2>Chinese Checkers AI</h2>
+    </div>
+
+    <div class="headerRight">
+        <button class="restartTopBtn" onclick="restartGame()">Restart</button>
+    </div>
+
+</div>
+
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<canvas id="board"></canvas>
+<div id="toast" class="toast hidden"></div>
+<div id="winnerPopup" class="winner hidden">
+    <div id="winnerText"></div>
+    <button onclick="restartGame()">Restart Game</button>
+</div>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
